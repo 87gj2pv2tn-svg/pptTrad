@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Dynamic Translation Panel</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 16px;
+        }
+
+        h3 {
+            margin-top: 0;
+        }
+
+        #language-select {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+        }
+
+        #translateBtn {
+            background: #0078d4;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        #translateBtn:hover {
+            background: #005a9e;
+        }
+
+        #status {
+            margin-top: 12px;
+            font-style: italic;
+            color: #333;
+        }
+    </style>
+
+    <script src="translation-panel.js"></script>
+</head>
+
+<body>
+    <h3>Traduction automatique</h3>
+
+    <label for="language-select">Choisir la langue :</label>
+    <select id="language-select">
+        <option value="EN">Anglais</option>
+        <option value="FR">Français</option>
+        <option value="ES">Espagnol</option>
+        <option value="DE">Allemand</option>
+        <option value="IT">Italien</option>
+        <option value="PT">Portugais</option>
+        <option value="PT-BR">Portugais (Brésil)</option>
+        <option value="NL">Néerlandais</option>
+        <option value="SV">Suédois</option>
+        <option value="DA">Danois</option>
+        <option value="FI">Finnois</option>
+        <option value="NB">Norvégien</option>
+        <option value="PL">Polonais</option>
+        <option value="CS">Tchèque</option>
+        <option value="SK">Slovaque</option>
+        <option value="HU">Hongrois</option>
+        <option value="RO">Roumain</option>
+        <option value="EL">Grec</option>
+        <option value="BG">Bulgare</option>
+        <option value="RU">Russe</option>
+        <option value="UK">Ukrainien</option>
+        <option value="JA">Japonais</option>
+        <option value="ZH">Chinois simplifié</option>
+        <option value="ZH-HANT">Chinois traditionnel</option>
+        <option value="KO">Coréen</option>
+    </select>
+
+    <button id="translateBtn">Traduire</button>
+
+    <div id="status"></div>
+
+</body>
+</html>
