@@ -17,7 +17,7 @@
   </Hosts>
 
   <DefaultSettings>
-    <SourceLocation DefaultValue="https://VOTRE_DOMAINE/index.html"/>
+    <SourceLocation DefaultValue="https://github.com/87gj2pv2tn-svg/pptTrad/index.html"/>
   </DefaultSettings>
 
   <Permissions>ReadDocument</Permissions>
